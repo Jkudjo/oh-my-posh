@@ -1,6 +1,6 @@
 module oh-my-posh
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/Azure/go-ansiterm v0.0.0-20210617225240-d185dfc1b5a1
@@ -27,7 +27,7 @@ require (
 	golang.org/x/crypto v0.0.0-20220511200225-c6db032c6c88 // indirect
 	golang.org/x/image v0.0.0-20220413100746-70e8d0d3baa9
 	golang.org/x/sys v0.0.0-20220503163025-988cb79eb6c6
-	golang.org/x/text v0.3.7
+	golang.org/x/text v0.39.0
 	gopkg.in/ini.v1 v1.66.4
 	howett.net/plist v1.0.0 // indirect
 )
@@ -35,7 +35,7 @@ require (
 require (
 	github.com/hashicorp/hcl/v2 v2.12.0
 	github.com/spf13/cobra v1.4.0
-	golang.org/x/mod v0.5.1
+	golang.org/x/mod v0.37.0
 	gopkg.in/yaml.v3 v3.0.0-20220512140231-539c8e751b99
 )
 
@@ -58,7 +58,6 @@ require (
 	github.com/tklauser/go-sysconf v0.3.10 // indirect
 	github.com/tklauser/numcpus v0.4.0 // indirect
 	github.com/xo/terminfo v0.0.0-20210125001918-ca9a967f8778 // indirect
-	golang.org/x/xerrors v0.0.0-20220411194840-2f41105eb62f // indirect
 )
 
 require (
